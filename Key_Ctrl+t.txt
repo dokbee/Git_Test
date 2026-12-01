@@ -1,0 +1,5 @@
+Script
+Key
+Ctrl + t OnKeyDown
+Show "99999_TEST";
+HMI INTOUCH 화면을 만든 후, 혹은 기능을 완성한 후 운영할 TEST페이지이다.
